@@ -1102,7 +1102,7 @@ export interface PagesectionsMessage extends Struct.ComponentSchema {
   };
   attributes: {
     order: Schema.Attribute.Integer;
-    text: Schema.Attribute.String & Schema.Attribute.Required;
+    type: Schema.Attribute.String & Schema.Attribute.Required;
   };
 }
 
@@ -1146,7 +1146,7 @@ export interface PagesectionsOurTeam extends Struct.ComponentSchema {
   };
   attributes: {
     members: Schema.Attribute.Component<'pagesections.team-member', true>;
-    subtitle: Schema.Attribute.Text;
+    subtitle: Schema.Attribute.String;
     title: Schema.Attribute.String & Schema.Attribute.Required;
   };
 }
