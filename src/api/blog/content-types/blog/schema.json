@@ -42,7 +42,8 @@
         "blocks.paragraph",
         "blocks.paragraph-with-image",
         "blocks.full-image",
-        "elements.seo"
+        "elements.seo",
+        "blocks.faq-block"
       ]
     },
     "theme": {

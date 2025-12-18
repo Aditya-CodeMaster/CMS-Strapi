@@ -449,6 +449,7 @@ export interface ApiBlogBlog extends Struct.CollectionTypeSchema {
         'blocks.paragraph-with-image',
         'blocks.full-image',
         'elements.seo',
+        'blocks.faq-block',
       ]
     >;
     createdAt: Schema.Attribute.DateTime;
